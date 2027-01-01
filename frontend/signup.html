@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f5f5">
+<meta name="description" content="Create a 3vela account.">
+<link rel="canonical" href="/signup">
+<title>Create account · 3vela</title>
+<link rel="icon" href="/assets/favicon-32.png">
+<link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+<div id="top-progress" class="top-progress" hidden></div>
+<header id="app-header"></header>
+<main id="page" class="page">
+  <div class="auth-wrap">
+    <form class="auth-card" id="signup-form">
+      <img src="/assets/logo.png" alt="3vela" width="140">
+      <p class="tagline">Search less, find more.</p>
+      <h1>Create account</h1>
+      <label class="field">Name<input name="name" autocomplete="name" required></label>
+      <label class="field">Email<input name="email" type="email" autocomplete="username" required></label>
+      <label class="field">Password<input name="password" type="password" autocomplete="new-password" required></label>
+      <div class="meter" aria-hidden="true"><i></i></div>
+      <div class="strength" role="status" aria-live="polite"></div>
+      <label class="check"><input type="checkbox" name="terms"> I agree to the <a href="/terms">Terms</a></label>
+      <label class="check"><input type="checkbox" name="privacy"> I agree to the <a href="/privacy">Privacy Policy</a></label>
+      <p class="field-error" data-error-for="terms" hidden></p>
+      <p class="field-error" data-error-for="form" hidden></p>
+      <button class="btn" type="submit" disabled>Create account</button>
+      <button class="btn secondary" type="button" data-google>Continue with Google</button>
+      <p class="hint">Already with us? <a href="/login">Sign in</a></p>
+    </form>
+  </div>
+</main>
+<nav id="app-nav"></nav>
+<script src="/js/icons.js"></script>
+<script src="/js/config.js"></script>
+<script src="/js/common.js"></script>
+<script src="/js/support.js"></script>
+<script src="/js/auth.js"></script>
+</body>
+</html>

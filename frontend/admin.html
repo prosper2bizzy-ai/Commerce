@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f5f5">
+<meta name="description" content="Admin on 3vela.">
+<link rel="canonical" href="/admin">
+<title>Admin · 3vela</title>
+<link rel="icon" href="/assets/favicon-32.png">
+<link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+<div id="top-progress" class="top-progress" hidden></div>
+<header id="app-header"></header>
+<main id="page" class="page">
+  <h1>Admin</h1><div id="admin-gate"><div id="gate-loading"></div><div id="gate-signin" hidden><p><a href="/login?next=/admin">Sign in</a> to continue.</p></div><div id="gate-denied" hidden><p>This account does not have admin access.</p></div><div id="gate-create" hidden><form class="auth-card" id="pass-create"><label class="field">Create a 5-digit passcode<input name="passcode" id="admin-passcode" inputmode="numeric" autocomplete="off" maxlength="5" required></label><button class="btn">Save passcode</button></form></div><div id="gate-pass" hidden><form class="auth-card" id="pass-enter"><label class="field">Your 5-digit passcode<input name="passcode" id="admin-passcode" inputmode="numeric" autocomplete="off" maxlength="5" required></label><button class="btn">Send my code</button></form></div><div id="gate-code" hidden><p id="code-timer" role="status"></p><p id="dev-code"></p><form class="auth-card" id="code-enter"><label class="field">6-digit email code<input name="code" id="admin-code" inputmode="numeric" autocomplete="off" maxlength="6" required></label><button class="btn">Confirm</button></form></div></div><div id="admin-shell" hidden><div class="chips" role="tablist"><button type="button" class="btn" role="tab" data-tab="posts">Posts</button><button type="button" class="btn" role="tab" data-tab="requests">Requests</button><button type="button" class="btn" role="tab" data-tab="support">Support</button><button type="button" class="btn" role="tab" data-tab="categories">Categories</button><button type="button" class="btn" role="tab" data-tab="analytics">Analytics</button><button type="button" class="btn" role="tab" data-tab="users">Users</button><button type="button" class="btn" role="tab" data-tab="guide">Guide</button></div><div id="admin-panel"></div></div>
+</main>
+<nav id="app-nav"></nav>
+<script src="/js/icons.js"></script>
+<script src="/js/config.js"></script>
+<script src="/js/common.js"></script>
+<script src="/js/support.js"></script>
+<script src="/js/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f5f5">
+<meta name="description" content="Affiliate deals, posted like a chat. Search less, find more.">
+<link rel="canonical" href="/">
+<title>3vela</title>
+<link rel="icon" href="/assets/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.json">
+<link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+<a class="skip" href="#page">Skip to content</a>
+<div id="top-progress" class="top-progress" hidden></div>
+<header id="app-header"></header>
+<main id="page" class="page">
+  <section class="hero">
+    <h1>Discover your next favourite.</h1>
+    <p class="tagline">Search less, find more.</p>
+    <p>Affiliate deals, posted like a chat. We may earn a commission when you buy.</p>
+  </section>
+  <div class="layout">
+    <aside class="sidebar" id="sidebar" aria-label="Categories"></aside>
+    <div>
+      <div class="cat-tools">
+        <div id="cat-row" class="cat-row" aria-label="Product categories"></div>
+        <button type="button" id="all-cats" class="text-btn">All categories</button>
+      </div>
+      <nav id="crumbs" class="crumbs" aria-label="Breadcrumb"></nav>
+      <form id="filters" class="filters">
+        <label>Sort <select name="sort"><option value="newest">Newest</option><option value="popular">Popular</option><option value="price_asc">Price up</option><option value="price_desc">Price down</option></select></label>
+        <label>Min <input name="min" inputmode="decimal" aria-label="Minimum price"></label>
+        <label>Max <input name="max" inputmode="decimal" aria-label="Maximum price"></label>
+        <label class="check"><input type="checkbox" name="hot"> Hot</label>
+        <label class="check"><input type="checkbox" name="fresh"> New today</label>
+      </form>
+      <div id="related" class="chips" aria-label="Related searches"></div>
+      <h2 id="feed-title">Browse the market</h2>
+      <div id="feed" class="feed" aria-live="polite"></div>
+      <div id="more"></div>
+    </div>
+  </div>
+</main>
+<div id="drawer" class="drawer" hidden role="dialog" aria-modal="true" aria-label="All categories"></div>
+<footer class="site">3vela · Search less, find more. · <a href="/help">Help</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a></footer>
+<nav id="app-nav"></nav>
+<script src="/js/icons.js"></script>
+<script src="/js/config.js"></script>
+<script src="/js/common.js"></script>
+<script src="/js/support.js"></script>
+<script src="/js/market.js"></script>
+</body>
+</html>

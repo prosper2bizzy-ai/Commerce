@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f5f5">
+<title>Reset password · 3vela</title>
+<link rel="icon" href="/assets/favicon-32.png">
+<link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+<div id="top-progress" class="top-progress" hidden></div>
+<header id="app-header"></header>
+<main id="page" class="page">
+  <div class="auth-wrap">
+    <form class="auth-card" id="forgot-form">
+      <h1>Reset password</h1>
+      <label class="field">Email<input name="email" type="email" required></label>
+      <div id="reset-code" hidden>
+        <label class="field">Code<input name="code" inputmode="numeric" maxlength="6"></label>
+        <label class="field">New password<input name="password" type="password" autocomplete="new-password"></label>
+        <div class="meter" aria-hidden="true"><i></i></div>
+        <div class="strength" role="status"></div>
+        <p class="hint" id="dev-code"></p>
+      </div>
+      <p class="field-error" data-error-for="form" hidden></p>
+      <button class="btn" type="submit">Send code</button>
+      <p class="hint"><a href="/login">Back to sign in</a></p>
+    </form>
+  </div>
+</main>
+<nav id="app-nav"></nav>
+<script src="/js/icons.js"></script>
+<script src="/js/config.js"></script>
+<script src="/js/common.js"></script>
+<script src="/js/support.js"></script>
+<script src="/js/auth.js"></script>
+</body>
+</html>
